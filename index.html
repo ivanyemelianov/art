@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Watercolour and ink by Ivan Y. Explore the artwork from the holiday postcard and other paintings.">
+<title>Ivan Y. — Watercolour &amp; Ink</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#202824;--muted:#49584f;--line:#cdd2c6;--red:#8c392d}
+*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:1.08rem/1.65 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:3px solid var(--red);outline-offset:5px}img{display:block;width:100%;height:auto}
+.wrap{width:min(1160px,calc(100% - 3rem));margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 0;border-bottom:1px solid var(--line)}
+header strong{font:600 1.4rem Georgia,serif}nav{display:flex;gap:clamp(.7rem,3vw,2rem);flex-wrap:wrap}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,6rem);align-items:center;padding:clamp(3rem,8vw,7rem) 0}
+.eyebrow{font: .9rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--red)}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.02;margin:0;letter-spacing:-.045em}h1{font-size:clamp(3.6rem,9vw,7.5rem)}h2{font-size:clamp(2.6rem,6vw,4.8rem)}
+.intro{max-width:32ch;color:var(--muted);margin:1.4rem 0 1.8rem}.button{display:inline-block;padding:.7rem 1.15rem;background:#284137;color:white;text-decoration:none}.button:hover{background:#365746}
+figure{margin:0}figcaption{padding-top:.65rem;font:1.05rem Georgia,serif}.hero img{box-shadow:0 12px 30px #2028241d}
+.work{border-top:1px solid var(--line);padding:3rem 0 5rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.3rem 1.5rem;margin-top:2rem}
+.mat{display:grid;place-items:center;background:#e8ebe2;aspect-ratio:1.14;padding:6%}.mat img{width:100%;height:100%;min-height:0;object-fit:contain}
+.contact{background:#284137;color:#fff;padding:clamp(3rem,8vw,6rem) 0}.contact p{max-width:44ch}.contact a{overflow-wrap:anywhere;font-weight:650}
+footer{padding:1.3rem 0;color:var(--muted);font-size:.92rem}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.wrap{width:calc(100% - 2rem)}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="wrap"><strong>Ivan Y.</strong><nav aria-label="Main navigation"><a href="#work">Artwork</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero wrap" aria-labelledby="title">
+<div><p class="eyebrow">Watercolour &amp; ink</p><h1 id="title">Art by<br>Ivan Y.</h1><p class="intro">A lighthouse, a neighbourhood hydrant, and other small things worth a closer look.</p><a class="button" href="#work">Explore the artwork</a></div>
+<figure><img src="lighthouse.webp" alt="Watercolour of a red and white lighthouse on a rocky shore"><figcaption>The lighthouse from the holiday postcard</figcaption></figure>
+</section>
+<section class="work wrap" id="work" aria-labelledby="work-title">
+<h2 id="work-title">Selected work</h2>
+<div class="grid">
+<figure><div class="mat"><img src="hydrant.webp" alt="Watercolour of a hydrant with red caps beside a wooden fence" loading="lazy"></div><figcaption>The neighbourhood hydrant</figcaption></figure>
+<figure><div class="mat"><img src="gull.webp" alt="Gull perched on a post above blue-grey water" loading="lazy"></div><figcaption>Gull on a piling</figcaption></figure>
+<figure><div class="mat"><img src="blossom.webp" alt="Pink blossom on a tall green stem" loading="lazy"></div><figcaption>Pink blossom</figcaption></figure>
+<figure><div class="mat"><img src="cottage.webp" alt="Ink and watercolour sketch of a small cottage with a steep roof" loading="lazy"></div><figcaption>The cottage</figcaption></figure>
+<figure><div class="mat"><img src="dog.webp" alt="White dog with a curled tail against a blue-grey wash" loading="lazy"></div><figcaption>White dog</figcaption></figure>
+<figure><div class="mat"><img src="stems.webp" alt="Botanical ink drawing of clustered flowers on a grey wash" loading="lazy"></div><figcaption>Botanical study</figcaption></figure>
+</div>
+</section>
+<section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap"><h2 id="contact-title">Let’s talk art.</h2><p>If a piece caught your eye or you’d like to ask about the artwork, I’d love to hear from you.</p><a href="mailto:ivan.emelyanov.94@gmail.com">ivan.emelyanov.94@gmail.com</a></div></section>
+</main>
+<footer class="wrap">Artwork by Ivan Y.</footer>
+</body>
+</html>
